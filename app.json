@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "goal-tracker",
+    "name": "Huipulle",
     "slug": "goal-tracker",
-    "version": "1.0.0",
+    "version": "1.7.6",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/vuori1.png",
     "scheme": "goaltracker",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -14,28 +14,40 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/android-icon-foreground.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "foregroundImage": "./assets/images/vuori1.png",
+        "monochromeImage": "./assets/images/vuori1.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.codevallu2.goaltracker",
+      "notification": {
+        "icon": "./assets/images/vuori3.png",
+        "color": "#82BEEB"
+      }
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/vuori1.png"
     },
     "plugins": [
       "expo-router",
       [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/vuori3.png",
+          "color": "#82BEEB"
+        }
+      ],
+      [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
+          "image": "./assets/images/vuori1.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#F8F9FA",
           "dark": {
-            "backgroundColor": "#000000"
+            "image": "./assets/images/vuori1.png",
+            "backgroundColor": "#02040A"
           }
         }
       ]
@@ -43,6 +55,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c9774d86-4f9d-4c68-8616-3b0fb91f7166"
+      }
     }
   }
 }
