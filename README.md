@@ -69,13 +69,4 @@ cp .env.example .env.local
 npx expo start
 ```
 
-## Tietoturva lyhyesti
 
-- Firebase-konfiguraatio luetaan ympäristömuuttujista (`EXPO_PUBLIC_FIREBASE_*`)
-- `EXPO_PUBLIC_*` arvot ovat clientissä näkyviä, joten niihin ei laiteta salaisia avaimia
-- Varsinaiset salaisuudet pidetään vain backendissä
-
-## GitHub-push ohjeet
-
-Erillinen selkeä ohje löytyy tiedostosta:
-[`docs/git-push-ohjeet.md`](docs/git-push-ohjeet.md)
